@@ -5,6 +5,7 @@ The heatpumptd.com website: the heat pump test drive home page, the plans page, 
 - Each page is a folder with an `index.html` (`amacan/index.html` is `/amacan/`). Edit the HTML directly.
 - Shared styles and fonts are in `assets/`. Images are in `assets/img/`.
 - The contact forms open the visitor's email app with the message addressed to the organisation on that page (`data-mailto` on the `<form>`), because a static site has no server to post to.
+- The 3D models people view in AR are in `assets/models/` (`.glb` for Android, `.usdz` for iPhone and iPad). Each has a page under `ar/`, and the QR codes in the pictures point at those pages on www.heatpumptd.com.
 
 ## Pointing heatpumptd.com here
 
